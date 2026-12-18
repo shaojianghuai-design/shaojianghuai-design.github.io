@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shaojianghuai-design.github.io/sitemap.xml
